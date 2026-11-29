@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-28",
+  "checked": "2026-11-29",
   "entries": [
     {
       "id": "2026-11-25-edge-reconstruction-linear-density",
@@ -153,7 +153,7 @@
       "who": "OpenAI",
       "system": "Unnamed internal OpenAI model",
       "sum": "A paper posted on November 24 claims a matching lower bound for multiplying two n by n matrices: any formal arithmetic circuit needs at least half of n to the power 9/4 multiplications or divisions, over every field. Together with the 9/4 upper bound OpenAI's model claimed earlier, which others have since extended to every field, that would fix the exponent at exactly 9/4 and refute the long-held conjecture that it could be pushed down to 2. A companion paper with the same tensor-geometry method claims to prove the Erdős–Rado sunflower conjecture with a base depending only on the number of petals.",
-      "open": "Not peer reviewed, and OpenAI is the only source. The Lean formalization covers division-free circuits only, not the full statement with division, and OpenAI says results in its repository that lack full formal proofs could have issues. No outside expert has commented on the lower bound yet.",
+      "open": "Not peer reviewed, and no outside expert has checked the lower-bound proof. The Lean formalization covers division-free circuits only, not the full statement with division, and OpenAI says results in its repository that lack full formal proofs could have issues. On November 24 the Northeastern complexity theorist Emanuele Viola welcomed the result on his blog as a tight bound, noting that it applies to arithmetic circuits and so does not rule out a faster algorithm of another kind; he did not say he had checked the argument.",
       "src": [
         {
           "label": "OpenAI paper",
@@ -170,6 +170,10 @@
         {
           "label": "Tensor-geometry companion paper",
           "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf"
+        },
+        {
+          "label": "Emanuele Viola’s blog",
+          "url": "https://emanueleviola.wordpress.com/2026/11/24/welcome-to-the-golden-age-of-computational-complexity-theory/"
         }
       ]
     },
