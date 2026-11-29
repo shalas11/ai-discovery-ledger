@@ -2,6 +2,78 @@
   "checked": "2026-11-28",
   "entries": [
     {
+      "id": "2026-11-25-edge-reconstruction-linear-density",
+      "date": "2026-11-25",
+      "logged": "2026-11-28",
+      "field": "Mathematics",
+      "title": "Gemini agents claim Harary’s edge reconstruction conjecture for all graphs with at least 1,000 edges per vertex",
+      "who": "Google (Cogentic team: Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang)",
+      "system": "Cogentic agent framework on Gemini 4",
+      "sum": "Frank Harary conjectured in 1964 that a graph with four or more vertices can be rebuilt, up to relabelling, from the collection of copies made by deleting one edge at a time. A 47-page paper posted by Google on November 25 claims this for every simple graph with at least 1,000 times as many edges as vertices, and so for every graph whose vertices all have degree at least 2,000. The best general threshold since Müller’s 1977 result needed more than n times log n edges for n vertices; Google says Cogentic wrote the paper and a Lean 4 proof from a single prompt.",
+      "open": "Not peer reviewed and not independently checked; Google’s Cogentic team is the only source. The Lean formalization is described as complete but has not been released. Sparse graphs, below the 1,000-edges-per-vertex threshold, are not covered, so the full conjecture is still open.",
+      "src": [
+        {
+          "label": "Cogentic paper (PDF)",
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/edge_reconstruction/paper.pdf"
+        },
+        {
+          "label": "Paper summary (README)",
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/edge_reconstruction/README.md"
+        },
+        {
+          "label": "Cogentic research papers on GitHub",
+          "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-25-one-fifth-approximate-nash",
+      "date": "2026-11-25",
+      "logged": "2026-11-28",
+      "field": "Computer science",
+      "title": "Gemini agents claim a fast algorithm for 1/5-approximate Nash equilibria in two-player games",
+      "who": "Google (Cogentic team: Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas, Di Wang)",
+      "system": "Cogentic agent framework on Gemini 4",
+      "sum": "A 41-page paper in Google’s November 25 batch claims a deterministic polynomial-time algorithm that, for any two-player game with payoffs between 0 and 1, finds a pair of strategies where neither player can gain more than 1/5 by switching. Earlier polynomial-time methods guaranteed about 0.3393 (Tsaknakis and Spirakis), then 1/3 (Deligkas and colleagues, 2023) and about 0.3095 (Li and Li, 2026). Google says Cogentic produced the paper and a full Lean 4 proof with no human input after the first prompt.",
+      "open": "Not peer reviewed and not independently checked; Google’s Cogentic team is the only source. The Lean formalization is described as complete but has not been released. No outside expert has commented on it yet.",
+      "src": [
+        {
+          "label": "Cogentic paper (PDF)",
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/bimatrix_nash_equilibrium/paper.pdf"
+        },
+        {
+          "label": "Paper summary (README)",
+          "url": "https://raw.githubusercontent.com/google-research/google-research/master/cogentic_research_papers/bimatrix_nash_equilibrium/README.md"
+        },
+        {
+          "label": "Cogentic research papers on GitHub",
+          "url": "https://github.com/google-research/google-research/tree/master/cogentic_research_papers"
+        }
+      ],
+      "chart": {
+        "title": "Best proven guarantee for a polynomial-time approximate Nash equilibrium (lower is better)",
+        "bars": [
+          {
+            "label": "Tsaknakis and Spirakis",
+            "value": 0.3393
+          },
+          {
+            "label": "Deligkas et al. (2023)",
+            "value": 0.3333
+          },
+          {
+            "label": "Li and Li (2026)",
+            "value": 0.3095
+          },
+          {
+            "label": "Cogentic claim",
+            "value": 0.2
+          }
+        ],
+        "note": "The last bar is an unreviewed claim; the earlier bounds also allow an extra arbitrarily small margin."
+      }
+    },
+    {
       "id": "2026-11-23-deterministic-linear-time-mst",
       "date": "2026-11-23",
       "logged": "2026-11-27",
