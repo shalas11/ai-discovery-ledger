@@ -2,6 +2,23 @@
   "checked": "2026-11-29",
   "entries": [
     {
+      "id": "2026-11-25-oridtp-dual-target-peptides",
+      "date": "2026-11-25",
+      "logged": "2026-11-29",
+      "field": "Medicine",
+      "title": "Tencent’s AI designs peptides that hit two drug targets at once and work in mice",
+      "who": "Tencent AI for Life Sciences Lab with Shenzhen University of Advanced Technology, Chengdu University of Traditional Chinese Medicine and others",
+      "system": "ORIDTP",
+      "sum": "A Nature paper describes ORIDTP, an AI platform that designed new peptides acting on two receptors at once. Six of its designs for the GLP-1 and glucagon receptors, targets of current obesity drugs, were more active at both receptors than the strongest natural peptides, and the lead caused weight loss and better blood sugar in obese and diabetic mice without signs of nausea. Asked with no further training to block two cancer immune checkpoints, PD-1 and CTLA-4, it produced 15 designs, of which 8 blocked both and the best cut tumour size by 94.2% in mice.",
+      "open": "Results so far are in cells and mice only; no human testing has been reported. The work comes largely from the company that built the platform.",
+      "src": [
+        {
+          "label": "Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11338-1"
+        }
+      ]
+    },
+    {
       "id": "2026-11-25-edge-reconstruction-linear-density",
       "date": "2026-11-25",
       "logged": "2026-11-28",
