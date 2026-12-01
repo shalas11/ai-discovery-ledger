@@ -1,6 +1,37 @@
 {
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "entries": [
+    {
+      "id": "2026-11-16-reinhardt-conjecture-smoothed-octagon",
+      "date": "2026-11-16",
+      "logged": "2026-12-01",
+      "field": "Mathematics",
+      "title": "Two proofs of Reinhardt’s 1934 packing conjecture credit AI models with most of the work",
+      "who": "Fei Xue; The-Anh Vu-Le",
+      "system": "ChatGPT 6.1 Sol and ChatGPT dot (Xue); ChatGPT Pro, Claude Opus 5.5 and Codex (Vu-Le)",
+      "sum": "Fei Xue posted a 430-page proof on November 16 that the smoothed octagon packs the plane worse than any other centrally symmetric convex shape, with a best density of about 0.9024, as Karl Reinhardt guessed in 1934. Xue proposed the bound on the number of arcs, while ChatGPT 6.1 Sol proved the six cases left over and organised the paper. Separately, The-Anh Vu-Le released a Lean 4 proof of the same result whose argument was drafted by ChatGPT Pro and formalised by Claude, and whose 8,294 declarations use only Lean’s standard axioms.",
+      "open": "Neither proof is peer reviewed. Vu-Le’s repository says no person has checked its proof by hand, relying on the Lean kernel, and Xue’s argument leans on computer-checked finite steps that others have yet to rerun. Xue’s paper also notes a third, computer-assisted proof by Lucas Schmutz from the same period, which this ledger has not reviewed.",
+      "src": [
+        {
+          "label": "Fei Xue, A proof of the Reinhardt conjecture (arXiv)",
+          "url": "https://arxiv.org/abs/2611.21470"
+        },
+        {
+          "label": "The-Anh Vu-Le, Lean 4 proof (GitHub)",
+          "url": "https://github.com/vltanh/lean4-smoothed-octagon"
+        }
+      ],
+      "image": {
+        "file": "2026-11-16-reinhardt-conjecture-smoothed-octagon.png",
+        "width": 1280,
+        "height": 1188,
+        "alt": "Rows of interlocking smoothed octagons, octagons with rounded corners, tiling a flat plane with small gaps between them",
+        "caption": "The densest known packing of smoothed octagons, which fills about 90.2% of the plane.",
+        "credit": "Toby Hudson",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Smoothed_Octagon_Packed.svg"
+      }
+    },
     {
       "id": "2026-11-30-claude-module-lattice-quantum-algorithm",
       "date": "2026-11-30",
@@ -10,7 +41,7 @@
       "who": "Anthropic",
       "system": "Unnamed internal research Claude model",
       "sum": "Anthropic posted four lattice papers, all credited to an internal Claude model, with Lean proofs of 132 main statements and 190 supporting ones. The headline 283-page paper gives quantum algorithms that run in quasi-polynomial time for module lattices of small rank over power-of-two cyclotomic rings, including random instances of search Module-LWE, the kind of structured problem that the NIST standards ML-KEM and ML-DSA rely on. Scott Aaronson called it a huge development in cryptanalysis while noting that the attack needs a large quantum computer.",
-      "open": "Not peer reviewed, and no outside cryptographer has yet published a check of the proofs. The algorithms are only asymptotically fast: the paper itself says they are not practical at the parameter sizes of ML-KEM and ML-DSA, and Aaronson says the constants are far too large for real use. The Lean formalization was written by AI models, and Anthropic leaves it to readers to judge whether its statements match the papers. Unstructured lattice problems are not affected.",
+      "open": "Not peer reviewed. On November 30 the Cryptography Incident Review Group, a panel of cryptographers, published an initial assessment that accepts the result as a new theoretical bound but judges its cost against ML-KEM and ML-DSA to be “galactic”, well above earlier attacks that were already out of reach; it does not say it checked the proofs or the Lean code, and it expects the attack to be improved. The algorithms are only asymptotically fast, and the gain applies as the ring degree grows, while the standards raise security in a different way. The Lean formalization was written by AI models, and Anthropic leaves it to readers to judge whether its statements match the papers. Unstructured lattice problems are not affected.",
       "src": [
         {
           "label": "Anthropic formal-math repository: lattices",
@@ -23,6 +54,10 @@
         {
           "label": "Scott Aaronson, Shtetl-Optimized",
           "url": "https://scottaaronson.blog/?p=10405"
+        },
+        {
+          "label": "Cryptography Incident Review Group: initial assessment",
+          "url": "https://cirg.org/statements/1/"
         }
       ]
     },
