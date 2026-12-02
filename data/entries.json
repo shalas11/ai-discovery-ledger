@@ -1,6 +1,50 @@
 {
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "entries": [
+    {
+      "id": "2026-11-24-hadwiger-covering-three-dimensions",
+      "date": "2026-11-24",
+      "logged": "2026-12-02",
+      "field": "Mathematics",
+      "title": "Gemini-based system proves Hadwiger’s covering conjecture in three dimensions",
+      "who": "Dror Aiger and Goran Žužić (Google Research); Sariel Har-Peled (University of Illinois)",
+      "system": "Experimental Google harness on Gemini 4 Carbon",
+      "sum": "A preprint posted on November 24 proves that every three-dimensional convex body can be covered by eight slightly shrunken copies of itself, the case of a conjecture made by Hugo Hadwiger in 1957 and independently by Gohberg and Markus. The best bound for general bodies had been 14, set by Prymak in 2023, after earlier steps down from 34, 20 and 16. The authors say a Google search harness built on Gemini 4 Carbon found the proof with little human steering, and another Gemini agent wrote a Lean 4 formal check of it.",
+      "open": "Not peer reviewed and no outside expert has published a check; the three authors, two of them at Google, say they verified the mathematics themselves. The conjecture remains open in four and more dimensions.",
+      "src": [
+        {
+          "label": "Aiger, Har-Peled and Žužić, Hadwiger’s Covering Conjecture in Three Dimensions (arXiv)",
+          "url": "https://arxiv.org/abs/2611.32334"
+        }
+      ],
+      "image": {
+        "file": "2026-11-24-hadwiger-covering-three-dimensions.jpg",
+        "width": 264,
+        "height": 400,
+        "alt": "Black-and-white portrait photograph of the mathematician Hugo Hadwiger",
+        "caption": "Hugo Hadwiger, who posed the covering conjecture in 1957, photographed in 1973.",
+        "credit": "Konrad Jacobs",
+        "license": "CC BY-SA 2.0 de",
+        "source": "https://commons.wikimedia.org/wiki/File:Hugo_Hadwiger.jpg"
+      }
+    },
+    {
+      "id": "2026-11-24-visibility-vc-dimension-six",
+      "date": "2026-11-24",
+      "logged": "2026-12-02",
+      "field": "Mathematics",
+      "title": "Gemini search finds the exact VC-dimension of visibility in simple polygons: six",
+      "who": "Dror Aiger (Google Research); Sariel Har-Peled (University of Illinois)",
+      "system": "Experimental search harness on Gemini 4 Carbon",
+      "sum": "A preprint posted on November 24 proves that no simple polygon can contain seven points arranged so that, for every subset of them, some spot in the polygon sees exactly that subset. Pavel Valtr built such an arrangement for six points in 1998, so six is now the exact answer; the best upper bound had been 14, from Gilbers and Klein in 2014. The proof splits the problem into 74 cases, each ruled out by a checkable SAT-solver certificate, and the authors say it was found with a Gemini 4 Carbon search harness they built and steered.",
+      "open": "Not peer reviewed. The Lean 4 check of the upper bound assumes an axiomatic description of simple polygons rather than building them from scratch, and the work comes from the same Google-linked team as its Hadwiger result.",
+      "src": [
+        {
+          "label": "Aiger and Har-Peled, The VC-Dimension of Visibility in Simple Polygons Is Six (arXiv)",
+          "url": "https://arxiv.org/abs/2611.31760"
+        }
+      ]
+    },
     {
       "id": "2026-11-16-reinhardt-conjecture-smoothed-octagon",
       "date": "2026-11-16",
