@@ -2,6 +2,37 @@
   "checked": "2026-12-03",
   "entries": [
     {
+      "id": "2026-11-27-kaplansky-unit-conjecture-integers",
+      "date": "2026-11-27",
+      "logged": "2026-12-03",
+      "field": "Mathematics",
+      "title": "OpenAI’s Astra builds a unit that breaks the 1940 unit conjecture for whole-number group rings",
+      "who": "Charles O’Neill",
+      "system": "GPT-6.2 Astra and Claude",
+      "sum": "Charles O’Neill says OpenAI’s GPT-6.2 Astra, working under his direction, found a non-trivial unit in the integral group ring of the Promislow group, answering a question Graham Higman posed in his 1940 thesis. Giles Gardam disproved the conjecture over a two-element field in 2021, and later work covered other prime fields and the complex numbers, but the whole-number case stayed open; the new unit also settles the conjecture over every field. Astra came up with the construction, an explicit triple commutator, along with its proof and the first checking programs, while Claude wrote a second, independent checker and the manuscript.",
+      "open": "Not peer reviewed, and no outside mathematician has published a check. O’Neill says he has checked the arguments himself. Two separate programs confirm that the unit and its inverse have whole-number coefficients, and Lean 4 proofs cover that and the unit being non-trivial, but some identities in the argument were proved by hand rather than in Lean.",
+      "src": [
+        {
+          "label": "O’Neill’s release page and preprint",
+          "url": "https://charlesponeill.com/maths-releases/promislow-units/"
+        },
+        {
+          "label": "Mathfell claim entry",
+          "url": "https://mathfell.com/claims/kaplansky-s-unit-conjecture-over-the-integers-2026-11-27"
+        }
+      ],
+      "image": {
+        "file": "2026-11-27-kaplansky-unit-conjecture-integers.jpg",
+        "width": 500,
+        "height": 667,
+        "alt": "Photograph of the mathematician Irving Kaplansky in 1988",
+        "caption": "Irving Kaplansky, who popularised the unit conjecture, photographed in Berkeley in 1988.",
+        "credit": "George Bergman",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Irving_Kaplansky_1988_cropped.jpg"
+      }
+    },
+    {
       "id": "2026-12-01-cellgemma-gpnmb-car-t",
       "date": "2026-12-01",
       "logged": "2026-12-03",
