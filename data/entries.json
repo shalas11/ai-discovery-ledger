@@ -1,6 +1,61 @@
 {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "entries": [
+    {
+      "id": "2026-12-01-cellgemma-gpnmb-car-t",
+      "date": "2026-12-01",
+      "logged": "2026-12-03",
+      "field": "Medicine",
+      "system": "CellGemma",
+      "who": "Google DeepMind, with lab work by unnamed academic partners",
+      "title": "Google says its cell model picked drugs that make thyroid tumours visible to CAR T cells",
+      "sum": "Google DeepMind said on December 1 that CellGemma, an open model built on Gemma 4 and trained on more than 564 million measured cell states, ran over a million simulated experiments covering nearly 20,000 human genes and 15,000 drugs to look for ways to raise the GPNMB protein on the surface of thyroid cancer cells. Tumour cells with little or no GPNMB are invisible to CAR T cells aimed at that target. Academic partners tested the drugs the model ranked highest on thyroid cancer cell lines, found that several did raise GPNMB, and reported that pre-treating the cells then let human GPNMB CAR T cells wipe them out, which the CAR T cells alone could not do.",
+      "open": "Google is the only source and calls the experiment a laboratory proof of concept. The blog post does not name the partner labs or the drugs, say how many were tested, or give any numbers for how much GPNMB rose or how many cells were killed, and the lab work is not in the preprint, which covers the model itself. The tests were in cell lines, not animals or people.",
+      "src": [
+        {
+          "label": "Google DeepMind blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-gemini-maria-one-pot-carbon-bond",
+      "date": "2026-11-30",
+      "logged": "2026-12-03",
+      "field": "Chemistry",
+      "system": "Gemini 4 Argon in Google Antigravity, paired with Molecule.one's Maria platform",
+      "who": "Molecule.one and Google DeepMind",
+      "title": "Gemini proposes a new one-pot reaction, and a robotic lab makes it work in 31 days",
+      "sum": "Molecule.one and Google DeepMind reported on November 30 that Gemini 4 Argon, given an open brief, produced ten reaction ideas, of which chemists kept three; the chosen one joins an amine and an aldehyde and then strips out the nitrogen atom with a cheap commercial reagent, leaving a new carbon-carbon bond, all in a single vessel. The model also drafted the first bench protocol, and Maria's robotic lab planned 384 trial reactions in about half an hour. The first round failed at the second step because the model had picked a solvent that destroys the reagent; after chemists swapped it, a second round of microscale reactions worked for 37 of 96 amine-aldehyde pairs, six of seven scaled-up runs reproduced, and 39 of the 52 products made had no exact match in two large commercial compound catalogues.",
+      "open": "The preprint is not peer reviewed, and the two companies are the only source. Chemists gated every stage, diagnosed the solvent problem the model and its human reviewers both missed, and co-designed the second round, so this is not an autonomous discovery; the companies' own claims about the model's research taste and about the speed and novelty of the work have not been checked by anyone outside. Yields are modest, with the first isolated product at 5.2 percent and purified yields up to 20.5 percent, and the blog post's reaction counts for the second round do not match its own figure. ChemRxiv blocked our attempt to read the preprint directly.",
+      "src": [
+        {
+          "label": "Molecule.one and Google DeepMind write-up",
+          "url": "https://www.molecule.one/posts/near-autonomous-chemical-reaction-discovery-with-gemini-and-maria"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-21-bladder-cancer-health-records",
+      "date": "2026-11-21",
+      "logged": "2026-12-03",
+      "field": "Medicine",
+      "system": "PRECISE-AGZ",
+      "who": "Shang-Ming Zhou and Xu Wang (University of Plymouth), with two NHS trusts in Bristol",
+      "title": "A model reading old health records finds unexpected bladder cancer signals years before diagnosis",
+      "sum": "Plymouth researchers set a machine learning system loose on the anonymised records of nearly 70,000 patients in Wales, covering 1995 to 2020, and it cut 48,261 possible indicators down to 38 that predict bladder cancer. It picked up signals at least twelve months before diagnosis, in some cases up to five years, and in testing flagged 85 percent of the people who had the cancer while correctly clearing 91 percent of those who did not, which the authors say beats current NHS referral rules. Alongside known risks such as smoking and blood in the urine, it linked long-term tamoxifen use to higher risk and Parkinson's disease and dementia to lower risk.",
+      "open": "The surprising links are statistical associations in one dataset, not causes, and the authors say they need separate study. All the records come from a single Welsh database, so the system has not been tested in another health service, and it is not in clinical use. The work is published in IEEE Transactions on Biomedical Engineering, so it has been peer reviewed, but no independent group has repeated the analysis.",
+      "src": [
+        {
+          "label": "University of Plymouth, via ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm"
+        }
+      ]
+    },
     {
       "id": "2026-11-24-hadwiger-covering-three-dimensions",
       "date": "2026-11-24",
