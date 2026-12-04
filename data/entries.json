@@ -1,6 +1,52 @@
 {
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "entries": [
+    {
+      "id": "2026-12-02-invariant-subspace-problem-hilbert-counterexample",
+      "date": "2026-12-02",
+      "logged": "2026-12-04",
+      "field": "Mathematics",
+      "title": "Anthropic posts a Claude-built operator that answers the invariant subspace problem in the negative",
+      "who": "Anthropic",
+      "system": "Unnamed internal research Claude model",
+      "sum": "Anthropic added a five-page paper, credited to Claude, to its formal-math repository on December 2 that builds a bounded operator on the Hilbert space ℓ² whose only closed invariant subspaces are zero and the whole space. That settles, in the negative, the long-open question of whether every such operator on a separable infinite-dimensional complex Hilbert space must leave some non-trivial closed subspace fixed; Enflo and Read had built counterexamples on other Banach spaces in the 1980s, but Hilbert space had stayed open. The operator is the limit of nilpotent operators on a growing tower of finite-dimensional spaces, each made of copies of the last with a small perturbation, and the whole argument comes with a Lean 4 proof that Lean’s kernel and two outside checkers accepted.",
+      "open": "Not peer reviewed, and no outside specialist has published a check; Anthropic says its own researchers read and confirmed the argument and that a Claude model wrote the Lean proof. The repository notes that no machine checks that the short Lean statement matches the paper, and its list of deviations says the Lean route differs from the paper in places, for example building the operator as a strong limit with a doubled error constant. The result contradicts 2023 preprints by Enflo and by Neville that claimed the opposite answer.",
+      "src": [
+        {
+          "label": "Anthropic formal-math repository: isp-hilbert-spaces",
+          "url": "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
+        },
+        {
+          "label": "Claude, A counterexample to the invariant subspace problem on ℓ² (PDF)",
+          "url": "https://raw.githubusercontent.com/anthropics/formal-math/main/isp-hilbert-spaces/paper.pdf"
+        },
+        {
+          "label": "Interesting Engineering",
+          "url": "https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02-amplituhedron-closed-ball",
+      "date": "2026-12-02",
+      "logged": "2026-12-04",
+      "field": "Mathematics",
+      "title": "ChatGPT supplies the key step in a proof that the physicists’ amplituhedron is a ball",
+      "who": "Thomas Lam (University of Michigan)",
+      "system": "ChatGPT 6.2",
+      "sum": "In a 10-page preprint posted on December 2, Thomas Lam proves that the tree amplituhedron in the physical case m = 4, the geometric shape Arkani-Hamed and Trnka linked to particle scattering, is topologically a closed ball for every allowed choice of external data. Earlier work had settled only special cases, such as m = 1, m = 2, and even m with symmetric or nearly minimal data. Lam writes that ChatGPT 6.2 came up with both the statement and the proof of the new topological criterion the argument rests on, and wrote most of the text under his direction.",
+      "open": "Not peer reviewed, and no outside check has been published. The result covers only m = 4; the general conjecture for every m stays open.",
+      "src": [
+        {
+          "label": "Thomas Lam, The amplituhedron is a ball (arXiv)",
+          "url": "https://arxiv.org/abs/2612.04015"
+        },
+        {
+          "label": "Mathfell claim entry",
+          "url": "https://mathfell.com/claims/amplituhedron-is-a-closed-ball-m-4-2026-12-03"
+        }
+      ]
+    },
     {
       "id": "2026-11-27-kaplansky-unit-conjecture-integers",
       "date": "2026-11-27",
