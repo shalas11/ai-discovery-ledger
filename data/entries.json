@@ -2,6 +2,23 @@
   "checked": "2026-12-05",
   "entries": [
     {
+      "id": "2026-12-01-nagata-conjecture-independent-check",
+      "date": "2026-12-01",
+      "logged": "2026-12-05",
+      "field": "Mathematics",
+      "title": "Liverpool mathematician checks OpenAI’s proof of Nagata’s 1959 conjecture and finds it holds",
+      "who": "Thomas Eckl (University of Liverpool), checking a manuscript released by OpenAI",
+      "system": "Unnamed OpenAI model, from the October 6 bulk release of AI-written manuscripts",
+      "sum": "Masayoshi Nagata conjectured in 1959 that a plane curve passing with given multiplicities through 10 or more very general points must have degree d with d times the square root of the number of points larger than the sum of the multiplicities; he proved it only when the number of points is a perfect square. In a preprint posted on December 1, Eckl rewrites the OpenAI manuscript, dated September 23, as a self-contained proof and concludes it is reasonable to call the conjecture a theorem, adding that the argument is surprisingly simple once cleaned up. He also checked that the accompanying Lean code compiles, states the conjecture correctly and relies only on standard axioms.",
+      "open": "Eckl’s check is itself a preprint, not peer reviewed. He found an error in the proof of one interpolation lemma (the lemma is reproved), much undefined terminology, and Lean code he calls poorly structured, with parts such as dehomogenization checked only by hand.",
+      "src": [
+        {
+          "label": "Eckl, Nagata’s Conjecture: Proof and Formalization by Open AI (arXiv)",
+          "url": "https://arxiv.org/abs/2612.02169"
+        }
+      ]
+    },
+    {
       "id": "2026-12-03-cohen-lenstra-average-5-torsion",
       "date": "2026-12-03",
       "logged": "2026-12-05",
@@ -1098,11 +1115,15 @@
       "who": "OpenAI",
       "system": "Internal frontier model",
       "sum": "Posted to GitHub across 372 topics, the claims include a matrix multiplication exponent of 9/4, a proof of the unique games conjecture and a wide zero-free region for the Riemann zeta function. About half the manuscripts come with Lean proofs.",
-      "open": "Three papers were retracted and 14 revised within two days. Some formal proofs appear to establish less than the papers claim, and full review is expected to take months.",
+      "open": "Three papers were retracted and 14 revised within two days, and some formal proofs appear to establish less than the papers claim. Checks are arriving one paper at a time: on December 1 Thomas Eckl (University of Liverpool) posted a preprint concluding that the manuscript on Nagata’s 1959 conjecture gives a correct proof after repairs. Most of the claims remain unchecked.",
       "src": [
         {
           "label": "Wikipedia",
           "url": "https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers"
+        },
+        {
+          "label": "Eckl, Nagata’s Conjecture: Proof and Formalization by Open AI (arXiv)",
+          "url": "https://arxiv.org/abs/2612.02169"
         }
       ]
     },
