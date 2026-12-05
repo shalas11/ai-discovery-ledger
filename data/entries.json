@@ -1,6 +1,44 @@
 {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "entries": [
+    {
+      "id": "2026-12-03-cohen-lenstra-average-5-torsion",
+      "date": "2026-12-03",
+      "logged": "2026-12-05",
+      "field": "Mathematics",
+      "title": "Google DeepMind’s Gemini agents prove the Cohen–Lenstra prediction for 5-torsion in class groups",
+      "who": "Carlo Pagano (Google DeepMind and Concordia University) with Google’s Superhuman Reasoning and Cogentic teams",
+      "system": "Cogentic multi-agent harness and Aletheia 2, running an internal version of Gemini 4",
+      "sum": "A 191-page paper posted on December 3 proves that, on average, the class group of an imaginary quadratic field has exactly 2 elements whose fifth power is the identity, the value Henri Cohen and Hendrik Lenstra predicted in 1984. The case of 3 was proved by Davenport and Heilbronn, but for 5 not even a bounded average was known: the best earlier bound on the total, over fields with discriminant up to X, was about X to the 5/4 power. Pagano writes that the AI harness made each of the three main breakthroughs, and a second paper by the same team bounds the second moment of 3-torsion.",
+      "open": "Not peer reviewed, and no outside number theorist has published a check. Google says the main theorems were formalized in Lean 4 with no extra axioms, but the Lean code had not been released when the papers were posted.",
+      "src": [
+        {
+          "label": "Pagano, The average 5-torsion in class groups of imaginary quadratic fields (PDF)",
+          "url": "https://raw.githubusercontent.com/google-deepmind/superhuman/main/cohen_lenstra/average_5_torsion.pdf"
+        },
+        {
+          "label": "Google DeepMind, Cohen–Lenstra results (GitHub)",
+          "url": "https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-polylog-memory-adversarial-bandits",
+      "date": "2026-12-01",
+      "logged": "2026-12-05",
+      "field": "Computer science",
+      "title": "Team of Claude agents finds a near-optimal bandit algorithm that needs almost no memory",
+      "who": "Sixue Xing, Kerui Wu, Haoyu He, Yipin Guo and Yiyu Shi (Notre Dame, UMass Amherst, Northeastern)",
+      "system": "Group Evolution, ten Claude Opus 5.5 agents that propose and review each other’s results",
+      "sum": "A system of ten AI agents designed an algorithm for the adversarial multi-armed bandit problem that keeps only a polylogarithmic number of bits in memory yet loses about the square root of arms times rounds, matching the known lower bound up to log factors. The best earlier algorithm with that little memory lost about T to the 2/3 power, and a SODA 2026 paper listed the question as open. The agents produced a proof that passes Lean’s kernel check in a single 15.6-hour run.",
+      "open": "Not peer reviewed; the authors say a human-readable write-up is still under submission and are the only source. The guarantee holds against oblivious adversaries.",
+      "src": [
+        {
+          "label": "arXiv: Agentic Group Evolution for Frontier Scientific Discovery",
+          "url": "https://arxiv.org/abs/2612.00750"
+        }
+      ]
+    },
     {
       "id": "2026-12-02-invariant-subspace-problem-hilbert-counterexample",
       "date": "2026-12-02",
