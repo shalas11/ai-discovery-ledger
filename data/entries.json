@@ -2,6 +2,66 @@
   "checked": "2026-12-05",
   "entries": [
     {
+      "id": "2026-12-04-smooth-4d-poincare-exotic-spheres",
+      "date": "2026-12-04",
+      "logged": "2026-12-05",
+      "field": "Mathematics",
+      "title": "OpenAI model claims exotic four-spheres exist, disproving the smooth 4D Poincaré conjecture",
+      "who": "OpenAI (papers credited only to the company)",
+      "system": "Unnamed, unreleased internal OpenAI model",
+      "sum": "OpenAI posted six AI-written manuscripts on December 4 that build smooth four-dimensional spaces which are topologically spheres but cannot be smoothly reshaped into the ordinary one which would make the smooth Poincaré conjecture false in dimension four. The lead paper, 177 pages long, detects the exotic structure with Khovanov homology, while a second route uses a count of nonabelian monopoles. A Lean proof accompanies the package and states that a smooth four-manifold exists that is homeomorphic but not diffeomorphic to the standard four-sphere.",
+      "open": "Not peer reviewed, and no outside topologist has published a check; early reports say specialists have only just started reading the papers. The Lean proof covers only the existence of an exotic four-sphere, uses an argument that differs from the one in the papers, and nobody outside OpenAI has reported rebuilding it. Other claims in the papers, such as the exact Yamabe invariant, are not formalized.",
+      "src": [
+        {
+          "label": "OpenAI math repository: history of additions",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        },
+        {
+          "label": "Lead paper: Exotic four-spheres detected by Khovanov homology",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+        },
+        {
+          "label": "Notes on the Lean proof",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/381.md"
+        },
+        {
+          "label": "MadRobot report, with early reactions",
+          "url": "https://madrobot.blog/2026/12/05/openai-smooth-poincare-conjecture-exotic-four-sphere/"
+        }
+      ],
+      "image": {
+        "file": "2026-12-04-smooth-4d-poincare-exotic-spheres.jpg",
+        "width": 371,
+        "height": 500,
+        "alt": "Black-and-white portrait photograph of Henri Poincaré, a bearded man in a dark suit",
+        "caption": "Henri Poincaré, after whom the conjecture is named.",
+        "credit": "Unknown author, via Wikimedia Commons",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Henri_Poincar%C3%A9-2.jpg"
+      }
+    },
+    {
+      "id": "2026-12-05-anthropic-openai-cryptography-weaknesses",
+      "date": "2026-12-05",
+      "logged": "2026-12-05",
+      "field": "Computer science",
+      "title": "Anthropic and OpenAI say unreleased models found weaknesses in internet cryptography, and keep the details secret",
+      "who": "Anthropic and OpenAI, in a joint statement",
+      "system": "Unreleased models from both companies (not named)",
+      "sum": "In a joint statement on December 5, the two companies said their researchers, working separately while testing unreleased models in recent months, found weaknesses in some of the mathematics behind cryptography that protects the internet. They say the flaws do not affect NIST's post-quantum standards, are not an immediate public threat, and are unrelated to Anthropic's earlier lattice papers. Both reported the findings to the US government, which referred to them in its December 2 call for a quick move to post-quantum encryption, and both plan to move their own systems to post-quantum cryptography by the first half of 2027.",
+      "open": "The companies are the only source and are withholding the methods, the affected systems and when the discoveries were made, so nothing can be checked from outside. No independent review is mentioned, and the statement does not say how much of the work the models did themselves.",
+      "src": [
+        {
+          "label": "OpenAI: joint statement on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "label": "Anthropic: joint statement on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-nagata-conjecture-independent-check",
       "date": "2026-12-01",
       "logged": "2026-12-05",
