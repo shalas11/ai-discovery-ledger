@@ -1,6 +1,31 @@
 {
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "entries": [
+    {
+      "id": "2026-12-05-element-distinctness-circuit-lower-bound",
+      "date": "2026-12-05",
+      "logged": "2026-12-07",
+      "field": "Computer science",
+      "title": "Researchers find OpenAI’s matrix paper also contains the first superlinear circuit bound for spotting repeats in a list",
+      "who": "OpenAI (paper); spotted by Or Zamir (Tel Aviv University) and Ryan Williams (MIT)",
+      "system": "Unnamed internal OpenAI model",
+      "sum": "A step inside OpenAI’s November 24 matrix multiplication paper, a lower bound on the cost of checking whether every item in a list is different, implies that ordinary Boolean circuits for this element distinctness problem need more than a linear number of gates, growing like n times a power of log n. Or Zamir and Ryan Williams pointed this out, as reported on December 5; the best previous lower bounds for any explicit problem in this model were linear, around 3n to 4n gates. Williams described the question, open since the early 1970s, as a black hole for research, and OpenAI’s release did not highlight the result.",
+      "open": "Not peer reviewed, and the argument has not been fully worked through by outside experts; Zamir called the paper poorly written and hard to follow. Reports disagree on whether the circuit bound is covered by OpenAI’s Lean proof, and OpenAI’s own summary of the Lean work mentions only the matrix result. The bound only bites for very large inputs and is far from what would be needed to separate P from NP.",
+      "src": [
+        {
+          "label": "OpenAI paper (Theorem 2.2, list distinctness)",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
+        },
+        {
+          "label": "AI Weekly report",
+          "url": "https://aiweekly.co/alerts/zamir-and-williams-find-openai-proof-hides-1970s-circuit-bound"
+        },
+        {
+          "label": "ProductWatch report, with earlier records",
+          "url": "https://productwatch.io/stories/openai-s-matrix-multiplication-paper-accidentally-solved-a-harder-50-year-old-problem"
+        }
+      ]
+    },
     {
       "id": "2026-12-04-smooth-4d-poincare-exotic-spheres",
       "date": "2026-12-04",
@@ -10,7 +35,7 @@
       "who": "OpenAI (papers credited only to the company)",
       "system": "Unnamed, unreleased internal OpenAI model",
       "sum": "OpenAI posted six AI-written manuscripts on December 4 that build smooth four-dimensional spaces which are topologically spheres but cannot be smoothly reshaped into the ordinary one which would make the smooth Poincaré conjecture false in dimension four. The lead paper, 177 pages long, detects the exotic structure with Khovanov homology, while a second route uses a count of nonabelian monopoles. A Lean proof accompanies the package and states that a smooth four-manifold exists that is homeomorphic but not diffeomorphic to the standard four-sphere.",
-      "open": "Not peer reviewed, and no outside topologist has published a check; early reports say specialists have only just started reading the papers. The Lean proof covers only the existence of an exotic four-sphere, uses an argument that differs from the one in the papers, and nobody outside OpenAI has reported rebuilding it. Other claims in the papers, such as the exact Yamabe invariant, are not formalized.",
+      "open": "Not peer reviewed, and no outside topologist has published a check; early reports say specialists have only just started reading the papers. The Lean proof covers only the existence of an exotic four-sphere, uses an argument that differs from the one in the papers, and nobody outside OpenAI has reported rebuilding it. Other claims in the papers, such as the exact Yamabe invariant, are not formalized. Nature reported on December 5 that Anthropic’s Levent Alpöge had reached similar results but has not posted them, so they cannot be compared.",
       "src": [
         {
           "label": "OpenAI math repository: history of additions",
@@ -27,6 +52,10 @@
         {
           "label": "MadRobot report, with early reactions",
           "url": "https://madrobot.blog/2026/12/05/openai-smooth-poincare-conjecture-exotic-four-sphere/"
+        },
+        {
+          "label": "MLQ report on expert reactions",
+          "url": "https://mlq.ai/news/openai-posts-a-claimed-disproof-of-the-smooth-4d-poincare-conjecture/"
         }
       ],
       "image": {
@@ -521,7 +550,7 @@
       "who": "OpenAI",
       "system": "Unnamed internal OpenAI model",
       "sum": "A paper posted on November 24 claims a matching lower bound for multiplying two n by n matrices: any formal arithmetic circuit needs at least half of n to the power 9/4 multiplications or divisions, over every field. Together with the 9/4 upper bound OpenAI's model claimed earlier, which others have since extended to every field, that would fix the exponent at exactly 9/4 and refute the long-held conjecture that it could be pushed down to 2. A companion paper with the same tensor-geometry method claims to prove the Erdős–Rado sunflower conjecture with a base depending only on the number of petals.",
-      "open": "Not peer reviewed, and no outside expert has checked the lower-bound proof. The Lean formalization covers division-free circuits only, not the full statement with division, and OpenAI says results in its repository that lack full formal proofs could have issues. On November 24 the Northeastern complexity theorist Emanuele Viola welcomed the result on his blog as a tight bound, noting that it applies to arithmetic circuits and so does not rule out a faster algorithm of another kind; he did not say he had checked the argument.",
+      "open": "Not peer reviewed, and no outside expert has checked the lower-bound proof. The Lean formalization covers division-free circuits only, not the full statement with division, and OpenAI says results in its repository that lack full formal proofs could have issues. On November 24 the Northeastern complexity theorist Emanuele Viola welcomed the result on his blog as a tight bound, noting that it applies to arithmetic circuits and so does not rule out a faster algorithm of another kind; he did not say he had checked the argument. On December 5 reports said Or Zamir (Tel Aviv University) and Ryan Williams (MIT) had noticed that a lemma in the paper also gives the first superlinear Boolean circuit lower bound for element distinctness, a result OpenAI had not highlighted; that part has not been independently checked either.",
       "src": [
         {
           "label": "OpenAI paper",
@@ -542,6 +571,10 @@
         {
           "label": "Emanuele Viola’s blog",
           "url": "https://emanueleviola.wordpress.com/2026/11/24/welcome-to-the-golden-age-of-computational-complexity-theory/"
+        },
+        {
+          "label": "AI Weekly: the hidden circuit bound",
+          "url": "https://aiweekly.co/alerts/zamir-and-williams-find-openai-proof-hides-1970s-circuit-bound"
         }
       ]
     },
