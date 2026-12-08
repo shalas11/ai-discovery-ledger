@@ -1,6 +1,35 @@
 {
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "entries": [
+    {
+      "id": "2026-12-07-abc-conjecture-vojta-alpoge-claude",
+      "date": "2026-12-07",
+      "logged": "2026-12-08",
+      "field": "Mathematics",
+      "title": "Alpöge says he and Claude have proofs of the abc conjecture and Vojta’s conjecture, but posts only the statements",
+      "who": "Levent Alpöge (Anthropic) and an unnamed colleague",
+      "system": "Claude",
+      "sum": "On the evening of December 7, Levent Alpöge said on X that he and a colleague he is not yet naming had obtained, leaning very heavily on Claude, an eight-item list of number theory results, headed by the abc conjecture over number fields, effective versions of Roth’s theorem and the Mordell conjecture, and Vojta’s conjecture. He also listed an effective form of the Zilber–Pink conjecture and a new proof of the extended Riemann hypothesis with the Artin and Dedekind conjectures. What he released is an archive of 41 Lean files, about 7,400 lines, that state the theorems but leave every proof as a placeholder; the abc file, for example, states the inequality with an explicit if astronomically large constant.",
+      "open": "Nothing can be checked yet: no proof, paper or Lean proof has been released, only statements, and Alpöge gives no date beyond saying the work will be out soon. He says the archive still contains errors and junk, and that Peter Scholze and collaborators were likely first on at least one item. The colleague is unnamed, Anthropic has not commented, and no outside mathematician has assessed the claims.",
+      "src": [
+        {
+          "label": "Alpöge’s Lean statements (archive)",
+          "url": "https://alpo.ge/statements_only.tar.gz"
+        },
+        {
+          "label": "MACCUS",
+          "url": "https://maccus.fr/en/abc-conjecture-claude/"
+        },
+        {
+          "label": "MLQ.ai",
+          "url": "https://mlq.ai/news/anthropics-levent-alpoge-claims-claude-aided-proofs-of-abc-and-vojta/"
+        },
+        {
+          "label": "ExplainX",
+          "url": "https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026"
+        }
+      ]
+    },
     {
       "id": "2026-12-05-element-distinctness-circuit-lower-bound",
       "date": "2026-12-05",
@@ -587,7 +616,7 @@
       "who": "OpenAI",
       "system": "Unnamed internal OpenAI model",
       "sum": "In the same November 24 batch, one paper claims a deterministic algorithm that solves any linear program with real coefficients in a number of steps polynomial in just the numbers of variables and constraints, a question Steve Smale made the ninth on his list of problems. A second paper claims simple polytopes with n facets whose graphs have diameter growing faster than any power of n, disproving the polynomial Hirsch conjecture; Santos's earlier counterexample, a 43-dimensional polytope with 86 facets, broke only Hirsch's original bound of n minus d steps.",
-      "open": "Neither paper is peer reviewed and no independent expert has checked them; OpenAI is the only source. The Lean proof of the linear programming result covers rational inputs only, not arbitrary real coefficients. The Hirsch result has a Lean formalization of its main statements.",
+      "open": "Neither paper is peer reviewed and no independent expert has checked either in full. On December 1 John Fearnley posted a human-written explanation of one ingredient, how OpenAI’s method solves L∞-norm contraction problems in polynomial time, but it does not check the full linear programming claim. The Lean proof of the linear programming result covers rational inputs only, not arbitrary real coefficients. The Hirsch result has a Lean formalization of its main statements.",
       "src": [
         {
           "label": "Linear programming paper",
@@ -604,6 +633,10 @@
         {
           "label": "Snape Report",
           "url": "https://snapereport.com/s/openai-preprints-claim-strongly-polynomial-lp-and-polynomial-hirsch-disproof"
+        },
+        {
+          "label": "Fearnley, arXiv 2612.02217",
+          "url": "https://arxiv.org/abs/2612.02217"
         }
       ]
     },
@@ -1228,7 +1261,7 @@
       "who": "OpenAI",
       "system": "Multi-agent system of roughly ten thousand agents",
       "sum": "The company said its system settled existence and smoothness for the fluid equations with a smooth external force, one of the seven Millennium Prize problems.",
-      "open": "No complete independent check has been published. A paper by Bastounis, Circelli and Hansen argues that the Lean code does not correspond to the written blow-up proof, citing at least two discrepancies; that does not by itself show the proof is wrong, and no OpenAI fix is on record. Credit is also disputed: mathematician Tristan Buckmaster says unpublished results of his reached OpenAI days earlier.",
+      "open": "No peer-reviewed check yet, but an outside one is in progress: on November 30 Zhen Lei and Xiao Ren posted a preprint giving a self-contained, simplified proof of OpenAI’s blow-up result with smooth forcing, using a new construction that drops several stages of the original argument. That preprint is itself not peer reviewed. A paper by Bastounis, Circelli and Hansen argues that OpenAI’s Lean code does not correspond to the written blow-up proof, citing at least two discrepancies, and no OpenAI fix is on record. Credit is also disputed: mathematician Tristan Buckmaster says unpublished results of his reached OpenAI days earlier.",
       "src": [
         {
           "label": "Wikipedia",
@@ -1245,6 +1278,10 @@
         {
           "label": "TechCrunch",
           "url": "https://techcrunch.com/2026/10/08/openais-math-solutions-arent-meeting-the-fields-standards-yet/"
+        },
+        {
+          "label": "Lei and Ren, arXiv 2611.41379",
+          "url": "https://arxiv.org/abs/2611.41379"
         }
       ]
     },
