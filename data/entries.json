@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "entries": [
     {
       "id": "2026-12-08-claude-dwarf-planet-candidate-tess",
@@ -128,7 +128,7 @@
       "who": "Anthropic and OpenAI, in a joint statement",
       "system": "Unreleased models from both companies (not named)",
       "sum": "In a joint statement on December 5, the two companies said their researchers, working separately while testing unreleased models in recent months, found weaknesses in some of the mathematics behind cryptography that protects the internet. They say the flaws do not affect NIST's post-quantum standards, are not an immediate public threat, and are unrelated to Anthropic's earlier lattice papers. Both reported the findings to the US government, which referred to them in its December 2 call for a quick move to post-quantum encryption, and both plan to move their own systems to post-quantum cryptography by the first half of 2027.",
-      "open": "The companies are the only source and are withholding the methods, the affected systems and when the discoveries were made, so nothing can be checked from outside. No independent review is mentioned, and the statement does not say how much of the work the models did themselves.",
+      "open": "The companies are still the only on-record source and have not published the methods or named the affected systems, so nothing can be checked from outside. On December 7 The New York Times, citing unnamed people familiar with the matter, reported that the weakness is in elliptic curve cryptography, that Anthropic’s model found it in October and OpenAI’s reached much the same result in November, and that it does not need a quantum computer; some of its sources called the attack practical on today’s machines, while one said only a weaker form of the cryptography looks exposed. Neither company has confirmed this, both pointed back to their joint statement, and no specific curve has been named. No independent review is mentioned, and it is still not said how much of the work the models did themselves.",
       "src": [
         {
           "label": "OpenAI: joint statement on recent advances in cryptography",
@@ -137,6 +137,14 @@
         {
           "label": "Anthropic: joint statement on recent advances in cryptography",
           "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "label": "Gizmodo on the New York Times report",
+          "url": "https://gizmodo.com/those-weaknesses-in-cryptography-due-to-ai-heres-where-they-reportedly-are-2000850087"
+        },
+        {
+          "label": "Unchained (via Yahoo) on the New York Times report",
+          "url": "https://www.yahoo.com/news/science/articles/anthropic-openai-encryption-finding-involves-113049428.html"
         }
       ]
     },
