@@ -2,6 +2,27 @@
   "checked": "2026-12-08",
   "entries": [
     {
+      "id": "2026-12-08-claude-dwarf-planet-candidate-tess",
+      "date": "2026-12-08",
+      "logged": "2026-12-08",
+      "field": "Astronomy",
+      "title": "Claude searches old telescope images on its own and finds a dwarf planet candidate beyond Neptune",
+      "who": "Nolan Koblischke (University of Toronto), with Anthropic",
+      "system": "Claude Fable 5.2",
+      "sum": "Given one prompt asking for Planet Nine or, failing that, a bright dwarf planet candidate, Claude wrote its own shift-and-stack search code for archival images from NASA’s TESS satellite, tried up to 25,000 possible motion paths per patch of sky, and in just under five hours flagged a faint moving object far beyond Neptune. Koblischke then found it at the predicted spot in a 2019 Subaru telescope image and added Isaac Newton Telescope observations, sharpening its orbit about fourfold; at its farthest the object goes nearly twice as far from the Sun as Pluto, and its size is estimated at roughly 700 to 900 kilometres, about a third of Pluto’s width. An MIT team led by Te Han had found the same object without AI driving the search and listed it as TESS TNO-2 in a mid-November preprint, and has invited Koblischke to join as a co-author.",
+      "open": "A candidate only: it is not a recognised dwarf planet, the size depends on an assumed reflectivity, and the orbit submission to the Minor Planet Center was still pending. Anthropic’s post is the main source for Claude’s role, and the find was not first: the MIT team’s preprint, which is not peer reviewed, reported the object earlier. Planet Nine was not found.",
+      "src": [
+        {
+          "label": "Anthropic: Using Claude to find a new dwarf planet candidate in public telescope data",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+        },
+        {
+          "label": "Han et al., Eleven trans-Neptunian objects and eight candidates discovered by TESS (arXiv)",
+          "url": "https://arxiv.org/abs/2611.18452"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-abc-conjecture-vojta-alpoge-claude",
       "date": "2026-12-07",
       "logged": "2026-12-08",
@@ -183,7 +204,7 @@
       "who": "Anthropic",
       "system": "Unnamed internal research Claude model",
       "sum": "Anthropic added a five-page paper, credited to Claude, to its formal-math repository on December 2 that builds a bounded operator on the Hilbert space ℓ² whose only closed invariant subspaces are zero and the whole space. That settles, in the negative, the long-open question of whether every such operator on a separable infinite-dimensional complex Hilbert space must leave some non-trivial closed subspace fixed; Enflo and Read had built counterexamples on other Banach spaces in the 1980s, but Hilbert space had stayed open. The operator is the limit of nilpotent operators on a growing tower of finite-dimensional spaces, each made of copies of the last with a small perturbation, and the whole argument comes with a Lean 4 proof that Lean’s kernel and two outside checkers accepted.",
-      "open": "Not peer reviewed, and no outside specialist has published a check; Anthropic says its own researchers read and confirmed the argument and that a Claude model wrote the Lean proof. The repository notes that no machine checks that the short Lean statement matches the paper, and its list of deviations says the Lean route differs from the paper in places, for example building the operator as a strong limit with a doubled error constant. The result contradicts 2023 preprints by Enflo and by Neville that claimed the opposite answer.",
+      "open": "Not peer reviewed. The first outside check has arrived: on December 4 Catalin Badea of the University of Reading and the Université de Lille posted a 48-page, self-contained human write-up of the construction, reporting no errors and adding a condition that makes the operator quasinilpotent, and on December 7 he posted a 20-page arXiv paper that proves again every statement it borrows from Claude’s paper and extends the method to real Hilbert spaces. Badea says he used large language models to understand and modify the construction, and neither of his papers is peer reviewed either. No machine checks that the short Lean statement matches the paper, and the Lean route differs from the paper in places. The result contradicts 2023 preprints by Enflo and by Neville that claimed the opposite answer.",
       "src": [
         {
           "label": "Anthropic formal-math repository: isp-hilbert-spaces",
@@ -196,6 +217,14 @@
         {
           "label": "Interesting Engineering",
           "url": "https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem"
+        },
+        {
+          "label": "Badea, A Hilbert space operator without non-trivial closed invariant subspaces: the coupled-block construction explained (Hexagon)",
+          "url": "https://hexagonmath.org/2612.00458v1"
+        },
+        {
+          "label": "Badea, Quasinilpotent and quasidiagonal operators without invariant subspaces on real and complex Hilbert spaces (arXiv)",
+          "url": "https://arxiv.org/abs/2612.11974"
         }
       ]
     },
