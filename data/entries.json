@@ -2,6 +2,31 @@
   "checked": "2026-12-09",
   "entries": [
     {
+      "id": "2026-11-25-cogentic-discrete-log-small-characteristic",
+      "date": "2026-11-25",
+      "logged": "2026-12-09",
+      "field": "Computer science",
+      "title": "Google’s Gemini agents claim a proven discrete logarithm algorithm that beats quasi-polynomial time in small-characteristic fields",
+      "who": "Google’s Cogentic team (harness built by Yang Cai, Vineet Gupta, Yanchen Jiang, Christopher Liaw, Aranyak Mehta, Grigoris Velegkas and Di Wang)",
+      "system": "Cogentic, an agent framework running on Gemini 4",
+      "sum": "A 36-page paper posted on November 25 gives a randomised algorithm, with no unproven assumptions, for computing discrete logarithms in finite fields whose characteristic is small and fixed. Its running time grows more slowly than the quasi-polynomial bounds proved by Kleinjung and Wesolowski in 2022 and by Lido in 2026, because the exponent is divided by a factor that grows like the logarithm of the logarithm of the logarithm of the field’s degree. The paper says Cogentic produced it entirely, with no human input beyond the first prompt.",
+      "open": "Not peer reviewed and not independently checked; Google’s Cogentic team is the only source. The Lean formalization is described as coming in a later companion release and has not been published. The gain over earlier bounds grows extremely slowly, and the result covers only fields of small characteristic, not the prime fields or elliptic curves behind most encryption in use.",
+      "src": [
+        {
+          "label": "Cogentic paper: Discrete logarithms in finite fields of fixed characteristic in sub-quasi-polynomial time",
+          "url": "https://github.com/google-research/google-research/blob/master/cogentic_research_papers/discrete_logarithm/paper.pdf"
+        },
+        {
+          "label": "Cogentic research papers index",
+          "url": "https://github.com/google-research/google-research/blob/master/cogentic_research_papers/README.md"
+        },
+        {
+          "label": "MLQ.ai on the six Cogentic papers",
+          "url": "https://mlq.ai/news/googles-cogentic-agent-posts-six-math-papers-led-by-a-claimed-proven-l13-bound-for-factoring-integers/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-08-claude-dwarf-planet-candidate-tess",
       "date": "2026-12-08",
       "logged": "2026-12-08",
