@@ -2,6 +2,27 @@
   "checked": "2026-12-10",
   "entries": [
     {
+      "id": "2026-12-10-alphafold-kinome-ark1-substrates",
+      "date": "2026-12-10",
+      "logged": "2026-12-10",
+      "field": "Biology",
+      "title": "AlphaFold Kinome predicts which enzymes tag which proteins, and finds new targets of a cell-division kinase in yeast",
+      "who": "Google DeepMind (Souradeep Basu, Michal Zielinski, Yannis Assael and colleagues), with Joseph Curran and Paul Nurse of the Francis Crick Institute",
+      "system": "AlphaFold Kinome, a model built on AlphaFold 3",
+      "sum": "AlphaFold Kinome predicts which kinase, an enzyme that attaches phosphate tags to proteins, acts on a given site; for unseen human sites tested against 372 active human kinases, the right one usually landed in the top 12. Trained only on human and mouse data, it was used in fission yeast, where switching off the cell-division kinase Ark1 stripped tags within minutes from 16 sites on 14 proteins, 11 of them never before linked to Ark1. The model had ranked Ark1 first for 8 of those 16 sites and in the top five for 13, pointing to roles for Ark1 in ribosome building and RNA splicing as well as chromosome handling.",
+      "open": "A preprint, not peer reviewed, and Google DeepMind and its Crick co-authors are the only source. The lab check covers one kinase in one organism, and the authors call the new Ark1 targets candidate direct substrates. For most of the more than 150 million released predictions there is no lab test, and accuracy depends strongly on the site’s trust rating.",
+      "src": [
+        {
+          "label": "Google DeepMind: AlphaFold Kinome",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+        },
+        {
+          "label": "Preprint: Structure-based prediction of kinase signalling across evolution (PDF)",
+          "url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/Structure-based%20prediction%20of%20kinase%20signalling%20across%20evolution.pdf"
+        }
+      ]
+    },
+    {
       "id": "2026-11-25-cogentic-discrete-log-small-characteristic",
       "date": "2026-11-25",
       "logged": "2026-12-09",
@@ -110,7 +131,7 @@
       "who": "OpenAI (papers credited only to the company)",
       "system": "Unnamed, unreleased internal OpenAI model",
       "sum": "OpenAI posted six AI-written manuscripts on December 4 that build smooth four-dimensional spaces which are topologically spheres but cannot be smoothly reshaped into the ordinary one which would make the smooth Poincaré conjecture false in dimension four. The lead paper, 177 pages long, detects the exotic structure with Khovanov homology, while a second route uses a count of nonabelian monopoles. A Lean proof accompanies the package and states that a smooth four-manifold exists that is homeomorphic but not diffeomorphic to the standard four-sphere.",
-      "open": "Not peer reviewed, and no outside topologist has published a check; early reports say specialists have only just started reading the papers. The Lean proof covers only the existence of an exotic four-sphere, uses an argument that differs from the one in the papers, and nobody outside OpenAI has reported rebuilding it. Other claims in the papers, such as the exact Yamabe invariant, are not formalized. Nature reported on December 5 that Anthropic’s Levent Alpöge had reached similar results but has not posted them, so they cannot be compared.",
+      "open": "Not peer reviewed, and no outside topologist has published a check of the papers. The Lean proof has now been rebuilt outside OpenAI: the Go Check Yourself project reported on December 6 that it rebuilt the code from OpenAI’s repository and that three separate proof checkers accepted it, and it judged that the formal statement does say an exotic four-sphere exists. That check covers only the existence of one exotic four-sphere, by an argument that differs from the papers; the project still lists the problem as open pending human review, and notes that no outside topologist or Lean specialist has reviewed the statement. Other claims in the papers, such as infinitely many exotic spheres and the exact Yamabe invariant, are not formalized. Nature reported on December 5 that Anthropic’s Levent Alpöge had reached similar results but has not posted them, so they cannot be compared.",
       "src": [
         {
           "label": "OpenAI math repository: history of additions",
@@ -131,6 +152,14 @@
         {
           "label": "MLQ report on expert reactions",
           "url": "https://mlq.ai/news/openai-posts-a-claimed-disproof-of-the-smooth-4d-poincare-conjecture/"
+        },
+        {
+          "label": "Go Check Yourself audit of the Lean proof",
+          "url": "https://gocheckyourself.org/open-problems/poincare/gcy-audit/"
+        },
+        {
+          "label": "WinBuzzer",
+          "url": "https://winbuzzer.com/2026/12/07/openais-exotic-4d-sphere-proof-passes-independent-software-checks-xcxwbn/"
         }
       ],
       "image": {
