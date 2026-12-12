@@ -1,6 +1,56 @@
 {
-  "checked": "2026-12-10",
+  "checked": "2026-12-12",
   "entries": [
+    {
+      "id": "2026-12-07-rfdpoly-rna-nucleoprotein-design",
+      "date": "2026-12-07",
+      "logged": "2026-12-12",
+      "field": "Biology",
+      "title": "AI design tool invents RNA shapes unlike any in nature, and the lab confirms they fold that way",
+      "who": "Andrew Favor, Riley Quijano and colleagues at the University of Washington Institute for Protein Design, with Rhiju Das's group at Stanford",
+      "system": "RFDpoly (RoseTTAFold diffusion for polymers) with NA-MPNN",
+      "sum": "A diffusion model built for protein design was extended to nucleic acids and asked to invent RNA structures from scratch, rather than copy known motifs. Of 50 compact designs sent for chemical probing, 42 matched their intended fold well enough to pass the team's threshold, and 19 went on to electron microscopy; the reconstructed structure of one 240-nucleotide design matched the computer model and had no close relative in the structure databases, the best match scoring only 0.33 on a scale where RNA folds count as similar above about 0.45. The same method designed protein-DNA assemblies, and an X-ray structure of one of them, solved at 2.2 angstrom resolution, sat within 1.76 angstroms of the design, bent DNA included.",
+      "open": "Peer reviewed in Nature Methods, which is unusual for entries here, but the designs were heavily filtered by computer before anything reached the bench, so the success rate from all designs generated is far lower than 42 of 50. The work shows shapes, not functions: none of the new RNAs was shown to do a useful biological job.",
+      "src": [
+        {
+          "label": "Nature Methods paper",
+          "url": "https://www.nature.com/articles/s41592-026-03340-2"
+        },
+        {
+          "label": "NA-MPNN paper",
+          "url": "https://www.nature.com/articles/s41592-026-03313-5"
+        },
+        {
+          "label": "Institute for Protein Design announcement",
+          "url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-04-scdori-glioblastoma-myt1l",
+      "date": "2026-11-04",
+      "logged": "2026-12-12",
+      "field": "Medicine",
+      "title": "Deep learning finds the switches behind glioblastoma's shape-shifting, and names a brake on it",
+      "who": "Manu Saraswat, Oliver Stegle, Moritz Mall and colleagues at EMBL, the German Cancer Research Center and the Wellcome Sanger Institute",
+      "system": "scDORI, a deep-learning model of single-cell gene regulation",
+      "sum": "Glioblastoma cells survive treatment by switching identity, and it was unclear whether the switching was random. The model read DNA, gene activity and regulatory marks in more than one million cells from the tumours of 12 patients and inferred the control network behind the switching: it is hierarchical and predictable, and low-plasticity states are held in place by repressor genes that silence the alternatives rather than being settled end points. The model picked MYT1L as the strongest of those repressors, and laboratory tests then confirmed it: raising MYT1L in patient-derived tumour cells cut identity switching even under standard therapy and slowed growth and invasion in mice, while removing it set the switching going again.",
+      "open": "Published in Nature after peer review, and the model's predictions were tested at the bench, which is more than most entries here can say. But MYT1L is a target idea, not a treatment: no drug is known to raise it in patients, and the evidence stops at patient-derived cells and mouse transplants. The published release gives no survival figures.",
+      "src": [
+        {
+          "label": "Nature paper",
+          "url": "https://doi.org/10.1038/s41586-026-11177-0"
+        },
+        {
+          "label": "EMBL announcement",
+          "url": "https://embl.org/news/science-technology/understanding-the-rules-of-brain-cancer/"
+        },
+        {
+          "label": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm"
+        }
+      ]
+    },
     {
       "id": "2026-12-10-alphafold-kinome-ark1-substrates",
       "date": "2026-12-10",
@@ -77,7 +127,7 @@
       "who": "Levent Alpöge (Anthropic) and an unnamed colleague",
       "system": "Claude",
       "sum": "On the evening of December 7, Levent Alpöge said on X that he and a colleague he is not yet naming had obtained, leaning very heavily on Claude, an eight-item list of number theory results, headed by the abc conjecture over number fields, effective versions of Roth’s theorem and the Mordell conjecture, and Vojta’s conjecture. He also listed an effective form of the Zilber–Pink conjecture and a new proof of the extended Riemann hypothesis with the Artin and Dedekind conjectures. What he released is an archive of 41 Lean files, about 7,400 lines, that state the theorems but leave every proof as a placeholder; the abc file, for example, states the inequality with an explicit if astronomically large constant.",
-      "open": "Nothing can be checked yet: no proof, paper or Lean proof has been released, only statements, and Alpöge gives no date beyond saying the work will be out soon. He says the archive still contains errors and junk, and that Peter Scholze and collaborators were likely first on at least one item. The colleague is unnamed, Anthropic has not commented, and no outside mathematician has assessed the claims.",
+      "open": "Nothing can be checked yet: no proof, paper or Lean proof has been released, only statements, and Alpöge gives no date beyond saying the work will be out soon. He says the archive still contains errors and junk, and that Peter Scholze and collaborators were likely first on at least one item. The colleague is unnamed, Anthropic has not commented, and no outside mathematician has assessed the claims. Quanta Magazine reported on December 11 that the proofs were still not public, and that several mathematicians were taking Alpöge at his word because of his record rather than because they had seen anything.",
       "src": [
         {
           "label": "Alpöge’s Lean statements (archive)",
@@ -94,6 +144,10 @@
         {
           "label": "ExplainX",
           "url": "https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026"
+        },
+        {
+          "label": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
         }
       ]
     },
