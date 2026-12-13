@@ -2,6 +2,35 @@
   "checked": "2026-12-12",
   "entries": [
     {
+      "id": "2026-12-11-saari-conjecture-four-bodies",
+      "date": "2026-12-11",
+      "logged": "2026-12-12",
+      "field": "Mathematics",
+      "title": "Illinois researchers say AI agents helped prove Saari’s 1969 conjecture for four orbiting bodies",
+      "who": "Ayan Mitra and Phuong M. Cao (NCSA, University of Illinois Urbana-Champaign)",
+      "system": "Parallel AI agents including OpenAI Codex, Google Antigravity and Claude Code; Claude Fable 5.2 finished the Lean proof",
+      "sum": "Two University of Illinois researchers claim that any four bodies moving in a plane under Newtonian gravity, without colliding and with a constant moment of inertia, must spin rigidly as a fixed shape, a question Donald Saari posed in 1969. Their project page says AI agents found the key algebraic step after a direct computation stalled and wrote the Lean proof under Cao’s direction. The equal-mass case is proved in Lean with no extra assumptions, about 157,000 lines in 327 modules, and is written up in a 66-page arXiv paper with a 213-page supplement.",
+      "open": "Not peer reviewed. Only the four-equal-mass case is fully checked in Lean; for unequal masses, the hardest steps enter the Lean proof as assumptions and rest on Gröbner-basis and interval-arithmetic scripts described in a working manuscript. The Lean proof has been checked only by Lean’s own kernel, and no outside expert has published a review. The arXiv paper itself does not mention AI.",
+      "src": [
+        {
+          "label": "Saari project page (University of Illinois)",
+          "url": "https://saariproject.web.illinois.edu/"
+        },
+        {
+          "label": "arXiv: Saari’s conjecture for four equal masses in the plane",
+          "url": "https://arxiv.org/abs/2612.01111"
+        },
+        {
+          "label": "Code, Lean proof and manuscript on GitHub",
+          "url": "https://github.com/am610/SAARI"
+        },
+        {
+          "label": "The Daily Illini",
+          "url": "https://dailyillini.com/news-stories/science-technology/2026/12/11/ui-researchers-prove-56-year-old-math-conjecture-with-ai/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-07-rfdpoly-rna-nucleoprotein-design",
       "date": "2026-12-07",
       "logged": "2026-12-12",
@@ -185,7 +214,7 @@
       "who": "OpenAI (papers credited only to the company)",
       "system": "Unnamed, unreleased internal OpenAI model",
       "sum": "OpenAI posted six AI-written manuscripts on December 4 that build smooth four-dimensional spaces which are topologically spheres but cannot be smoothly reshaped into the ordinary one which would make the smooth Poincaré conjecture false in dimension four. The lead paper, 177 pages long, detects the exotic structure with Khovanov homology, while a second route uses a count of nonabelian monopoles. A Lean proof accompanies the package and states that a smooth four-manifold exists that is homeomorphic but not diffeomorphic to the standard four-sphere.",
-      "open": "Not peer reviewed, and no outside topologist has published a check of the papers. The Lean proof has now been rebuilt outside OpenAI: the Go Check Yourself project reported on December 6 that it rebuilt the code from OpenAI’s repository and that three separate proof checkers accepted it, and it judged that the formal statement does say an exotic four-sphere exists. That check covers only the existence of one exotic four-sphere, by an argument that differs from the papers; the project still lists the problem as open pending human review, and notes that no outside topologist or Lean specialist has reviewed the statement. Other claims in the papers, such as infinitely many exotic spheres and the exact Yamabe invariant, are not formalized. Nature reported on December 5 that Anthropic’s Levent Alpöge had reached similar results but has not posted them, so they cannot be compared.",
+      "open": "Not peer reviewed. The first outside topologist to comment, Qiuyu Ren of Stanford, posted reading notes on December 5 and 6: he says the Lean statement looks right to him and that he believes a disproof exists, but he has not verified the 177-page Khovanov argument, finds it hard going, and is most worried about whether the derived modules it relies on are well defined. The Lean proof has also been rebuilt outside OpenAI: the Go Check Yourself project reported on December 6 that three separate proof checkers accepted it. That check covers only the existence of one exotic four-sphere, by a monopole argument that differs from the papers. Other claims, such as infinitely many exotic spheres and the exact Yamabe invariant, are not formalized. Anthropic’s Levent Alpöge is reported to have reached similar results but has not posted them, so they cannot be compared.",
       "src": [
         {
           "label": "OpenAI math repository: history of additions",
@@ -214,6 +243,14 @@
         {
           "label": "WinBuzzer",
           "url": "https://winbuzzer.com/2026/12/07/openais-exotic-4d-sphere-proof-passes-independent-software-checks-xcxwbn/"
+        },
+        {
+          "label": "Qiuyu Ren (Stanford), first reading notes, December 5",
+          "url": "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-05-initial-thoughts.html"
+        },
+        {
+          "label": "Qiuyu Ren, second reading notes, December 6",
+          "url": "https://web.stanford.edu/~qren18/blog/s4pc/2026-12-06-fragments.html"
         }
       ],
       "image": {
