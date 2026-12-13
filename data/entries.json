@@ -1,6 +1,43 @@
 {
-  "checked": "2026-12-12",
+  "checked": "2026-12-13",
   "entries": [
+    {
+      "id": "2026-12-12-openai-abc-schanuel-extended-riemann",
+      "date": "2026-12-12",
+      "logged": "2026-12-13",
+      "field": "Mathematics",
+      "title": "OpenAI model posts claimed proofs of the abc conjecture, Schanuel’s conjecture and the extended Riemann hypothesis",
+      "who": "OpenAI",
+      "system": "Unnamed internal OpenAI model",
+      "sum": "On December 12 OpenAI added 12 manuscripts, all dated December 11, to its public math repository, written by an unnamed internal model. They claim proofs of the abc conjecture (with an explicit, computable constant), Schanuel’s conjecture on exponentials and its p-adic version, the Mumford–Tate conjecture for abelian varieties, the conjectures of Leopoldt and Gross–Kuz’min, Vojta’s conjecture and strong Bombieri–Lang, effective Zilber–Pink, and the extended Riemann hypothesis for every number field, which contains the classical Riemann hypothesis. OpenAI says the transcendence results grew out of the tensor geometry from its November 24 release, and that Lean formalizations cover the headline statements of abc, Schanuel and the extended Riemann hypothesis.",
+      "open": "Not peer reviewed, and no outside mathematician has published a check of any of the 12 papers. OpenAI calls the manuscripts raw research data rather than finished papers and warns that unformalized results could have problems; its Lean notes say the formal statements do not cover the Mumford–Tate paper or parts of the tensor and monodromy theory. A Lean check also depends on the formal statements matching the real conjectures, which outsiders have not yet confirmed. Five days earlier Levent Alpöge announced Claude-aided results on several of the same problems, so credit is also unsettled.",
+      "src": [
+        {
+          "label": "OpenAI math repository: history",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        },
+        {
+          "label": "OpenAI: The abc conjecture (preprint)",
+          "url": "https://github.com/openai/math/tree/main/preprints/The-abc-conjecture-December-11-2026"
+        },
+        {
+          "label": "OpenAI: Lean scope for the Diophantine papers",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/383.md"
+        },
+        {
+          "label": "OpenAI: Lean scope for the extended Riemann hypothesis",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/384.md"
+        },
+        {
+          "label": "OpenAI: Lean scope for the transcendence papers",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/382.md"
+        },
+        {
+          "label": "Let’s Data Science",
+          "url": "https://letsdatascience.com/news/openai-posts-unreviewed-manuscript-claiming-proof-of-abc-con-d93fa8be"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-saari-conjecture-four-bodies",
       "date": "2026-12-11",
@@ -156,7 +193,7 @@
       "who": "Levent Alpöge (Anthropic) and an unnamed colleague",
       "system": "Claude",
       "sum": "On the evening of December 7, Levent Alpöge said on X that he and a colleague he is not yet naming had obtained, leaning very heavily on Claude, an eight-item list of number theory results, headed by the abc conjecture over number fields, effective versions of Roth’s theorem and the Mordell conjecture, and Vojta’s conjecture. He also listed an effective form of the Zilber–Pink conjecture and a new proof of the extended Riemann hypothesis with the Artin and Dedekind conjectures. What he released is an archive of 41 Lean files, about 7,400 lines, that state the theorems but leave every proof as a placeholder; the abc file, for example, states the inequality with an explicit if astronomically large constant.",
-      "open": "Nothing can be checked yet: no proof, paper or Lean proof has been released, only statements, and Alpöge gives no date beyond saying the work will be out soon. He says the archive still contains errors and junk, and that Peter Scholze and collaborators were likely first on at least one item. The colleague is unnamed, Anthropic has not commented, and no outside mathematician has assessed the claims. Quanta Magazine reported on December 11 that the proofs were still not public, and that several mathematicians were taking Alpöge at his word because of his record rather than because they had seen anything.",
+      "open": "Nothing can be checked yet: no proof, paper or Lean proof has been released, only statements, and Alpöge gives no date beyond saying the work will be out soon. He says the archive still contains errors and junk, and that Peter Scholze and collaborators were likely first on at least one item. The colleague is unnamed, Anthropic has not commented, and no outside mathematician has assessed the claims. Quanta Magazine reported on December 11 that the proofs were still not public, and that several mathematicians were taking Alpöge at his word because of his record rather than because they had seen anything. On December 12 OpenAI posted its own manuscripts and Lean proofs on several of the same problems, including abc, Vojta’s conjecture, effective Zilber–Pink and the extended Riemann hypothesis, noting Alpöge’s announcement; Alpöge’s proofs were still not public.",
       "src": [
         {
           "label": "Alpöge’s Lean statements (archive)",
@@ -177,6 +214,10 @@
         {
           "label": "Quanta Magazine",
           "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+        },
+        {
+          "label": "OpenAI math repository: history",
+          "url": "https://github.com/openai/math/blob/main/history.md"
         }
       ]
     },
