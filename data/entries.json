@@ -1,6 +1,27 @@
 {
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "entries": [
+    {
+      "id": "2026-12-15-passive-3d-quantum-memory-hayden-gemini",
+      "date": "2026-12-15",
+      "logged": "2026-12-16",
+      "field": "Physics",
+      "title": "Stanford physicist and Gemini prove a three-dimensional quantum memory can protect itself without active correction",
+      "who": "Patrick Hayden (Stanford University, visiting Google DeepMind)",
+      "system": "Gemini models in Google Antigravity, with the proof checked in Lean 4",
+      "sum": "Physicists had shown since the 1990s that quantum information can protect itself passively in four dimensions, but not in three. Earlier in 2026 another team built a 3D model that survives heat below a critical temperature; Hayden, working with Gemini, shows that a slight variant also stays stable under small imperfections in the system, a result Google says was formally verified in Lean. The first of two papers runs to 84 pages.",
+      "open": "Not yet peer reviewed. Google is the source for how much of the work Gemini did, and the second, companion paper covering heat and imperfections together is described but was not checked here.",
+      "src": [
+        {
+          "label": "Google blog: How Gemini 4 is helping scientists (Dec 15, 2026)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        },
+        {
+          "label": "arXiv 2611.21749: Robust Passive Quantum Memory in Three Dimensions, Part I",
+          "url": "https://arxiv.org/abs/2611.21749"
+        }
+      ]
+    },
     {
       "id": "2026-12-12-openai-abc-schanuel-extended-riemann",
       "date": "2026-12-12",
