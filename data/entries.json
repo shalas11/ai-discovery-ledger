@@ -1436,7 +1436,7 @@
       "who": "OpenAI, with a physics group led by David Gross",
       "system": "Internal reasoning model",
       "sum": "The third of three results announced together. OpenAI says the Yang–Mills existence part was formalized in Lean on October 16 and handed to a group of physicists for review.",
-      "open": "On November 9–10 the five-physicist group, which OpenAI chose, reported that the Lean code rebuilds cleanly and that its definitions match the standard statement of four-dimensional Yang–Mills existence, while saying it does not yet fully understand the proof. No fully independent check is on record, the 1,147-page written proof is still private, and the mass gap, the other half of the Millennium problem, is untouched. Critics including Peter Woit question whether the verified statement meets the prize problem's standard.",
+      "open": "The five physicists OpenAI picked reported in November that the Lean code rebuilds and matches the standard statement, and an English version of the proof came out on November 25. Quanta reported on December 9 that the construction covers short distances only: it does not show the field is unique at long distances and makes no progress on the mass gap, so the Millennium problem is not solved. A rival construction by Ethan Sussman and Levent Alpöge using Claude has the same limits, and no fully independent human check of either is on record.",
       "src": [
         {
           "label": "OpenAI",
@@ -1453,6 +1453,10 @@
         {
           "label": "CASRAI",
           "url": "https://casrai.org/news/ai-rivals-physics-mathematical-challenge-2026"
+        },
+        {
+          "label": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
         }
       ]
     },
