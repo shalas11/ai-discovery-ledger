@@ -1,6 +1,35 @@
 {
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "entries": [
+    {
+      "id": "2026-12-14-openai-beal-conjecture",
+      "date": "2026-12-14",
+      "logged": "2026-12-17",
+      "field": "Mathematics",
+      "title": "OpenAI model posts a claimed proof of Beal’s conjecture, with a Lean check of the main statement",
+      "who": "OpenAI",
+      "system": "Unnamed internal OpenAI model",
+      "sum": "On December 14 OpenAI added four manuscripts by an unnamed internal model to its public math repository, claiming a proof of Beal’s conjecture: if x^i + y^j = z^k in positive whole numbers with all three exponents at least 3, then x, y and z share a prime factor. Taking equal exponents gives a new route to Fermat’s Last Theorem, and the papers also claim the Erdős–Mollin–Walsh conjecture that no three consecutive whole numbers are all powerful, plus solutions to the Nagell–Ljunggren and signed Catalan equations. A Lean formalization proves the Beal statement, using a different argument from the written paper.",
+      "open": "Not peer reviewed, and no outside number theorist has published a check. The Lean proof does not follow the written proof and does not cover the main results of the other three papers, and outsiders have not yet confirmed that the formal statement matches the conjecture. The papers lean on the same unchecked height-inequality machinery as OpenAI’s December 12 abc release.",
+      "src": [
+        {
+          "label": "OpenAI math repository: history",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        },
+        {
+          "label": "OpenAI math repository: contents (family 385)",
+          "url": "https://github.com/openai/math/blob/main/CONTENTS.md"
+        },
+        {
+          "label": "OpenAI: Lean scope for the Beal papers",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/385.md"
+        },
+        {
+          "label": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-gp-tc-superconductor-ptpb3bi",
       "date": "2026-12-16",
