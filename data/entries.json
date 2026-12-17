@@ -2,6 +2,23 @@
   "checked": "2026-12-16",
   "entries": [
     {
+      "id": "2026-12-16-gp-tc-superconductor-ptpb3bi",
+      "date": "2026-12-16",
+      "logged": "2026-12-16",
+      "field": "Materials",
+      "title": "Cornell machine-learning model points chemists to a new superconductor, PtPb3Bi",
+      "who": "Eun-Ah Kim group, NSF AI Materials Institute at Cornell, with Leslie Schoop’s group at Princeton",
+      "system": "GP-Tc (custom statistical model trained on superconductivity data)",
+      "sum": "A model trained on about a century of superconductivity measurements screened roughly 185,000 known inorganic crystals and flagged more than 1,000 with no reported superconductivity that it predicted would superconduct above 10 kelvin. One of its picks, PtPb3Bi, was predicted to turn superconducting at 2.93 kelvin. Princeton chemists grew the crystal and measured 2.98 kelvin, and swapping platinum for gold, palladium or rhodium gave three more superconductors in the same family.",
+      "open": "Only one of the model’s predicted materials has been made and tested so far. None of the predicted candidates above 10 kelvin has been confirmed.",
+      "src": [
+        {
+          "label": "Cornell Chronicle",
+          "url": "https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-passive-3d-quantum-memory-hayden-gemini",
       "date": "2026-12-15",
       "logged": "2026-12-16",
