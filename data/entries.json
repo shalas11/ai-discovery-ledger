@@ -1,6 +1,27 @@
 {
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "entries": [
+    {
+      "id": "2026-12-17-claude-conjectures-biology-catalog",
+      "date": "2026-12-17",
+      "logged": "2026-12-19",
+      "field": "Biology",
+      "title": "Claude agents comb genome data and publish several hundred biology leads, four with early lab support",
+      "who": "Anthropic",
+      "system": "Teams of Claude agents",
+      "sum": "Anthropic says teams of Claude agents searched public genomics data for about two months and produced tens of thousands of candidate findings, which human scientists cut down to a catalog of several hundred. Its own lab reports early evidence for four, including a new family of RNA-guided DNA-cutting enzymes it calls FRIDGE, a DNA-cutting enzyme in corals, and what may be the first self-splicing proteins seen in animals. The company is offering up to $100 million in grants, starting at $120,000 in cash plus $100,000 in Claude credits per project, for outside labs to test the ideas.",
+      "open": "These are conjectures, not confirmed findings: only four have preliminary lab evidence, all from Anthropic’s own lab, and the accompanying preprint is not peer reviewed. Anthropic says some leads may be wrong or already known.",
+      "src": [
+        {
+          "label": "Anthropic: Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "label": "Fortune",
+          "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-openai-beal-conjecture",
       "date": "2026-12-14",
