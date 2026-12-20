@@ -1,6 +1,31 @@
 {
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "entries": [
+    {
+      "id": "2026-12-19-openai-bsd-rank-conjecture",
+      "date": "2026-12-19",
+      "logged": "2026-12-20",
+      "field": "Mathematics",
+      "title": "OpenAI model posts a claimed proof of the Birch and Swinnerton-Dyer rank conjecture",
+      "who": "OpenAI",
+      "system": "Unreleased internal OpenAI model",
+      "sum": "OpenAI added four manuscripts to its public maths repository claiming that, for every elliptic curve over the rational numbers, the rank equals the order of vanishing of its L-function, which is the part of the conjecture the $1 million Clay prize asks for. The same batch claims the Riemann hypothesis for these curves and their symmetric powers, and finiteness of Tate–Shafarevich groups for abelian varieties over number fields. The main BSD paper runs to about 896 pages and lists no human author.",
+      "open": "OpenAI is the only source, and no outside mathematician has publicly confirmed the proof. OpenAI says the rank statement is formalised in Lean, but no one outside has reported running that check, and the full formula with its leading coefficient is not proved in general. Several OpenAI maths papers from October were withdrawn soon after posting.",
+      "src": [
+        {
+          "label": "OpenAI math repository: update history",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        },
+        {
+          "label": "OpenAI math repository: Lean notes for family 386",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/386.md"
+        },
+        {
+          "label": "Mad Robot blog",
+          "url": "https://madrobot.blog/2026/12/20/openai-birch-swinnerton-dyer-proof-claim/"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-claude-conjectures-biology-catalog",
       "date": "2026-12-17",
