@@ -1,6 +1,31 @@
 {
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "entries": [
+    {
+      "id": "2026-12-21-gpt-ada-real-time-chiral-lattice",
+      "date": "2026-12-21",
+      "logged": "2026-12-25",
+      "field": "Physics",
+      "title": "OpenAI’s GPT-Ada supplies a proof that the Standard Model can be put on a grid for real-time simulation",
+      "who": "Nathaniel Craig (UC Santa Barbara)",
+      "system": "GPT-Ada",
+      "sum": "Simple lattice versions of the weak force bring in an unwanted right-handed twin for every left-handed particle. In a new preprint, Craig puts space on a grid but keeps time continuous, and OpenAI says GPT-Ada wrote the proof that carefully chosen interactions can, in principle, keep those twins out of low-energy physics while keeping the force laws intact. Craig then used OpenAI models to turn the idea into a working method, a step toward simulating the Standard Model in real time.",
+      "open": "Not yet peer reviewed. OpenAI’s post is the main source, it does not say how much of the work came from the model, and Craig calls the result a proof of concept. It follows his earlier lattice paper, also credited to an OpenAI model.",
+      "src": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/gpt-ada-physics"
+        },
+        {
+          "label": "Let’s Data Science",
+          "url": "https://letsdatascience.com/news/openai-details-gpt-adas-role-in-two-physics-preprints-072c74cc"
+        },
+        {
+          "label": "RuntimeWire",
+          "url": "https://runtimewire.com/article/openai-says-gpt-ada-proved-a-proposed-method-could-keep-unwanted-particles-out"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-nimfa-epidemic-conjecture-ai-proof",
       "date": "2026-12-21",
