@@ -1,6 +1,23 @@
 {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "entries": [
+    {
+      "id": "2026-12-20-kaist-ai-altermagnet-candidates",
+      "date": "2026-12-20",
+      "logged": "2026-12-26",
+      "field": "Materials",
+      "title": "Two AI models working together turn up eight candidate altermagnets for future memory chips",
+      "who": "Myung Joon Han and colleagues, KAIST Department of Physics",
+      "system": "A diffusion model that generates crystal structures, paired with a graph neural network that flags likely altermagnets",
+      "sum": "A generative model produced 51,200 new crystal structures, and a second model picked out 426 it rated as very likely altermagnets, a newly recognised kind of magnet of interest for low-power electronics. Physics calculations then cut the list to eight materials whose most stable state is altermagnetic, and four of them showed spin splitting in the top 10 percent of the reference materials.",
+      "open": "The candidates exist only on the computer: none has been made or measured in a lab, and the press release does not name the eight materials.",
+      "src": [
+        {
+          "label": "EurekAlert! (KAIST news release)",
+          "url": "https://eurekalert.org/news-releases/1156721"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-gpt-ada-real-time-chiral-lattice",
       "date": "2026-12-21",
