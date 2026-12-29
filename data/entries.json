@@ -1,6 +1,23 @@
 {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "entries": [
+    {
+      "id": "2026-12-16-cheng-yau-conjecture-bergman-metric",
+      "date": "2026-12-16",
+      "logged": "2026-12-29",
+      "field": "Mathematics",
+      "title": "Mathematicians credit ChatGPT 6 with essential help in settling the 1980 Cheng–Yau conjecture",
+      "who": "Chin-Yu Hsiao, Xiaojun Huang, Xiaoshan Li and Guokuan Shao",
+      "system": "ChatGPT 6 (OpenAI)",
+      "sum": "Four mathematicians posted a preprint on December 16 saying a smoothly bounded pseudoconvex domain carries a Kähler–Einstein Bergman metric only when it is, in effect, the unit ball, which is what Cheng and Yau conjectured in 1980. The new paper reduces the general case to a special h-extendible case that three of the authors had proved earlier without AI. Its abstract says the new step was done with essential assistance from ChatGPT 6.",
+      "open": "Not yet peer reviewed or independently checked. The paper does not say which parts of the argument the model supplied.",
+      "src": [
+        {
+          "label": "arXiv preprint 2612.27641",
+          "url": "https://arxiv.org/abs/2612.27641"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-kaist-ai-altermagnet-candidates",
       "date": "2026-12-20",
