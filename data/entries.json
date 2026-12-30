@@ -2,6 +2,23 @@
   "checked": "2026-12-29",
   "entries": [
     {
+      "id": "2026-12-07-sausage-conjecture-claude-lean",
+      "date": "2026-12-07",
+      "logged": "2026-12-29",
+      "field": "Mathematics",
+      "title": "Claude models produce a Lean-checked proof of the sausage conjecture in dimension five and up",
+      "who": "Rory Stolzenberg (directing); Anthropic Claude models",
+      "system": "Claude Opus 5 and 5.5, Claude Fable 5 and 5.1",
+      "sum": "A preprint claims a proof of László Fejes Tóth’s sausage conjecture, which says that in five or more dimensions, unit balls packed in a straight line take up the least possible total volume once wrapped together. Earlier proofs covered only dimension 40 and above, so the result is new for dimensions 5 to 39. The paper says Claude models wrote the mathematics, the computations, the text and a full Lean 4 formal proof between July and October 2026.",
+      "open": "No human mathematician has checked the written argument, and the person who directed the work says he has not verified the mathematics. The Lean proof is kernel-checked, but whether its formal statements match the theorems still needs a human check. Not yet peer reviewed.",
+      "src": [
+        {
+          "label": "arXiv: The sausage conjecture in dimensions five and higher",
+          "url": "https://arxiv.org/abs/2612.12173"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-cheng-yau-conjecture-bergman-metric",
       "date": "2026-12-16",
       "logged": "2026-12-29",
