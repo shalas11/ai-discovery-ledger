@@ -1,6 +1,27 @@
 {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "entries": [
+    {
+      "id": "2026-12-31-openai-grand-riemann-cosmic-censorship",
+      "date": "2026-12-31",
+      "logged": "2027-01-02",
+      "field": "Mathematics",
+      "title": "OpenAI ends the year with claimed proofs of the Grand Riemann Hypothesis and a failure of cosmic censorship",
+      "who": "OpenAI",
+      "system": "Unreleased internal OpenAI model",
+      "sum": "On December 31 OpenAI added 55 manuscripts in four families to its public maths repository. The largest, 39 entries on an \"arithmetic tensor curve\", claims the Grand Riemann Hypothesis and the Generalized Ramanujan Conjecture for unitary cuspidal representations of GL(n) over number fields, with further claimed consequences such as the strong Artin conjecture. Six papers claim an open set of smooth vacuum starting data in four-dimensional spacetime where both weak and strong cosmic censorship fail, and other families cover force-free Navier–Stokes blowup and bodies escaping to infinity under Newtonian gravity.",
+      "open": "OpenAI is the only source. The release entry mentions no Lean formalization or outside check, and no independent mathematician has reported reviewing the papers. Reports differ on the manuscript count.",
+      "src": [
+        {
+          "label": "OpenAI math repository: update history",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        },
+        {
+          "label": "OpenTools summary",
+          "url": "https://opentools.ai/news/openai-55-math-papers-navier-stokes-grand-riemann-hypothesis"
+        }
+      ]
+    },
     {
       "id": "2026-12-07-sausage-conjecture-claude-lean",
       "date": "2026-12-07",
